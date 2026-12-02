@@ -6,7 +6,7 @@
   },
   "items": [
     {
-      "year": "2027",
+      "year": "2026",
       "kind": "Conference",
       "title": "Adaptive Shot Management for Quantum Circuit-Cutting Services",
       "authors": "Alessandro Bocci, Giuseppe Bisicchia, Ernesto Pimentel, Antonio Brogi",
@@ -16,7 +16,7 @@
       "visible": true
     },
     {
-      "year": "2027",
+      "year": "2026",
       "kind": "Conference",
       "title": "Learning When to Stop: A Deep Reinforcement Learning Service for Adaptive Shot Allocation in Quantum Circuits",
       "authors": "Sergio De Crescenzo, Alessandro Bocci, Giuseppe Bisicchia, Andrea Cossu, Antonio Brogi",
