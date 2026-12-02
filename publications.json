@@ -6,6 +6,26 @@
   },
   "items": [
     {
+      "year": "2027",
+      "kind": "Conference",
+      "title": "Adaptive Shot Management for Quantum Circuit-Cutting Services",
+      "authors": "Alessandro Bocci, Giuseppe Bisicchia, Ernesto Pimentel, Antonio Brogi",
+      "venue": "Proceedings of ICSOC 2026, Springer, LNCS, vol. 17321, pp. 407–419",
+      "url": "https://doi.org/10.1007/978-981-92-8609-6_28",
+      "id": "pub-2027-1",
+      "visible": true
+    },
+    {
+      "year": "2027",
+      "kind": "Conference",
+      "title": "Learning When to Stop: A Deep Reinforcement Learning Service for Adaptive Shot Allocation in Quantum Circuits",
+      "authors": "Sergio De Crescenzo, Alessandro Bocci, Giuseppe Bisicchia, Andrea Cossu, Antonio Brogi",
+      "venue": "Proceedings of ICSOC 2026, Springer, LNCS, vol. 17321, pp. 440–449",
+      "url": "https://doi.org/10.1007/978-981-92-8609-6_31",
+      "id": "pub-2027-2",
+      "visible": true
+    },
+    {
       "year": "2026",
       "kind": "Journal",
       "title": "Shot Optimization in Quantum Computing: A Scoping Review",
